@@ -1,0 +1,10 @@
+C:\Users\hp\source\repos\My Notoebook\bin\Release\My Notoebook.exe.config
+C:\Users\hp\source\repos\My Notoebook\bin\Release\My Notoebook.exe
+C:\Users\hp\source\repos\My Notoebook\bin\Release\My Notoebook.pdb
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My Notoebook.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My_Notoebook.Form1.resources
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My_Notoebook.Properties.Resources.resources
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My Notoebook.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My Notoebook.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My Notoebook.exe
+C:\Users\hp\source\repos\My Notoebook\obj\Release\My Notoebook.pdb
